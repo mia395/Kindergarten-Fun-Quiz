@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kindergarten Fun Quiz</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body onload="showView('home')">
+    <div class="container">
+        
+        <div id="home-view" class="page-view" style="display: none;">
+            <h1>Welcome to the Fun Quiz 🚀</h1>
+            <p>Hello, little learner! Ready to test your knowledge of the classroom and fun places to visit? Let's go!</p>
+            
+            <div class="home-links">
+                <a href="#" onclick="startQuiz('classroom')">Start Quiz 1: Classroom Objects</a>
+                <a href="#" onclick="startQuiz('places')">Start Quiz 2: Places in Malaysia</a>
+            </div>
+
+            <p style="margin-top: 30px; text-align: center;">Click on a quiz to begin!</p>
+        </div>
+
+        
+        <div id="quiz-view" class="page-view" style="display: none;">
+            <h1 id="quiz-title">Quiz Title</h1>
+            <p id="quiz-intro">Quiz Introduction Text</p>
+            
+            <form id="quizForm">
+                <div id="questions-container">
+                    <p>Loading questions...</p>
+                </div>
+
+                <div class="controls">
+                    <button type="button" onclick="CheckAnswer()">Check Answer</button>
+                    <button type="button" onclick="TakeQuizAgain()">Take Quiz Again</button>
+                    <a href="#" onclick="showView('home')" class="home-button">Go to Home</a>
+                </div>
+            </form>
+            
+            <div id="feedbackArea" class="message-area"></div>
+        </div>
+
+    </div>
+    <script src="quiz.js"></script>
+</body>
+</html>

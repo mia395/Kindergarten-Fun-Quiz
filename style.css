@@ -1,0 +1,118 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7e6ff; 
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    margin: 0;
+}
+
+.container {
+    background-color: #f585c3;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    max-width: 700px;
+    width: 100%;
+}
+
+h1 {
+    color: #ffffff; 
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+.home-links {
+    text-align: center;
+    margin-top: 40px;
+}
+.home-links a {
+    display: inline-block;
+    padding: 15px 30px;
+    margin: 15px;
+    background-color: #ea54b0; 
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.home-links a:hover {
+    background-color: #d7286e;
+}
+
+
+
+.question-box {
+    margin-bottom: 25px;
+    padding: 20px;
+    border: 2px solid #f988ff; 
+    border-radius: 10px;
+    background-color: #fafafa;
+}
+
+.question-box p {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #f25d50; 
+}
+
+label {
+    display: block;
+    padding: 10px 0;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.2s;
+}
+
+input[type="radio"] {
+    margin-right: 15px;
+    transform: scale(1.5); 
+}
+
+.controls {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.controls button, .controls .home-button {
+    padding: 12px 25px;
+    margin: 0 10px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-decoration: none; 
+    display: inline-block;
+}
+
+.controls button:first-child { 
+    background-color: #28a745; 
+    color: white;
+}
+
+.controls button:nth-child(2) {
+    background-color: #dc3545; 
+    color: white;
+}
+
+.controls .home-button { 
+    background-color: #007bff; 
+    color: white;
+}
+
+.message-area {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.correct-feedback {
+    color: #28a745;
+    font-weight: normal;
+    font-style: italic;
+    margin-left: 10px;
+}
